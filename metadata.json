@@ -1,0 +1,5 @@
+{
+  "name": "HƯƠNG AI Book Reviewer (Vietnamese)",
+  "description": "Ứng dụng tự động nhận diện và viết review sách chi tiết, cảm xúc bằng tiếng Việt sử dụng Google Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
